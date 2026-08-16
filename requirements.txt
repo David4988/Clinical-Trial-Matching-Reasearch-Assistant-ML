@@ -1,0 +1,19 @@
+# Clinical-trial ML experimentation workspace — dependencies
+# Target interpreter: Python 3.11 (all wheels below install without a compiler).
+# See README "Environment setup".
+
+numpy>=1.26,<3
+scipy>=1.11
+pandas>=2.1,<3
+scikit-learn>=1.3
+xgboost>=2.0
+shap>=0.44            # optional at runtime; import is guarded with a fallback
+matplotlib>=3.7
+pyyaml>=6.0
+joblib>=1.3
+
+# testing
+pytest>=7.4
+
+# notebooks (optional — only needed to run notebooks/)
+# jupyter>=1.0
